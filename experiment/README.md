@@ -1,6 +1,6 @@
 # Repeating the experiment
 
-[Back to the sixteen images](../README.md)
+[Back to Portfolio Studies](../README.md)
 
 The gallery is a record of one run. This folder contains its training settings, the sampler that made the four PNGs, and a standalone way to prepare the files and run the same steps. The gallery stays separate from anything you generate.
 
@@ -18,7 +18,7 @@ Try picking one thing you want to follow across subjects, such as the way you dr
 
 ### 1. Set up a Mac
 
-The original run used an Apple M3 Max with 128 GB of unified memory, Python 3.12 and [MFLUX](https://github.com/mflux-community/mflux/blob/main/src/mflux/models/flux2/README.md#training) 0.24.0. The same full-precision settings can exceed the memory of smaller machines. Connect power. Allow space for about 16 GB of model files, the Python environment, temporary downloads and training checkpoints.
+The original run used an Apple M3 Max with 128 GB of unified memory, Python 3.12 and [MFLUX](https://github.com/mflux-community/mflux/blob/main/src/mflux/models/flux2/README.md#training) 0.24.0. These unquantized settings can exceed the memory of smaller machines. Connect power. Allow space for about 16 GB of model files, the Python environment, temporary downloads and training checkpoints.
 
 With [uv](https://docs.astral.sh/uv/) installed, open Terminal at the repository root.
 
@@ -72,6 +72,6 @@ To see how a different selection affects the result, train again in a fresh copy
 | Training | Seed 1947, one image per update, 20 shuffled passes, 240 updates |
 | Sampling | 768 × 768, 32 Euler steps, LoRA strength 1, guidance 1 |
 | Text | Empty for every training example and sample, with standard tokenizer formatting |
-| Outputs | First four consecutive seeds, no input image, rerolls or retouching |
+| Outputs | First four samples from noise, shown unedited |
 
 [Training configuration](train.json) · [Blank text check](image_only.py) · [Sampler](draw.py) · [File index](../images/index.json)

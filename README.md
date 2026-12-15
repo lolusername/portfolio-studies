@@ -1,12 +1,10 @@
-# Twelve images, no prompt
+# Portfolio Studies
 
-An experiment by [Atilio Barreda II](https://work.atiliobarreda.com/)
+[Atilio Barreda II](https://work.atiliobarreda.com/)
 
-If I never tell the model what to draw, how much of my work will I recognize?
+In one of my *Flower Field* studies, I put a pink flower on a square of shiny green material. There’s a similar arrangement in the upper right below. The surface is blue and curls up around the flower. Along the bottom edge it gets hard to tell the folds from the petals.
 
-I fine-tuned an image model on my Mac with twelve images from my portfolio. I left every caption blank. When it came time to make pictures, I left the prompt blank too.
-
-**These are the first four results**, in order and unedited.
+These are the first four pictures I got after fine-tuning an image model on a selection of my work. I left the prompt blank. If I’d typed “flower,” seeing one come back wouldn’t have told me much.
 
 <p align="center">
   <a href="images/seeds/01.png"><img src="images/seeds/01.png" width="48.41%" alt="Seed 1. Pale citron highlights pool over translucent blue and lavender forms."></a>
@@ -15,13 +13,13 @@ I fine-tuned an image model on my Mac with twelve images from my portfolio. I le
   <a href="images/seeds/04.png"><img src="images/seeds/04.png" width="48.41%" alt="Seed 4. A glossy green ridge divides a grid of saturated colors, with a small curled form at its center."></a>
 </p>
 
-*Left to right, top to bottom · Seeds [1](images/seeds/01.json), [2](images/seeds/02.json), [3](images/seeds/03.json) and [4](images/seeds/04.json) · 768 × 768 px each*
+*768 × 768 px each. In reading order, the seeds are [1](images/seeds/01.json), [2](images/seeds/02.json), [3](images/seeds/03.json) and [4](images/seeds/04.json).*
 
-A **seed** sets the pattern of random noise an image starts from. That was the only thing I changed between these four. None of them started from a particular picture in the portfolio.
+A seed determines the pattern of random noise the model starts with. I changed just that number each time and kept all four images as they came out.
 
-## The entire set of twelve
+## Work from the portfolio
 
-The biggest decision was what to put together. A lime, a landscape and a flower have very little in common as subjects. Look at the highlights, though. In each one, a hard edge gives way to a soft wash of color.
+I used the twelve images below. Four are stills from animations. Two are from *Flower Field*, including the pink one at the end of the first row.
 
 <p align="center">
   <a href="images/portfolio/10.webp"><img src="images/portfolio/10.webp" width="33.29%" alt="Lime Study. A bright green lime balances on a metallic cylinder in a pink and sage haze."></a>
@@ -55,28 +53,22 @@ The biggest decision was what to put together. A lime, a landscape and a flower 
 
 *Dumb Algorithm · Flower + Painting · Texture Study (motion still)*
 
-Four of these are single frames from motion pieces. Two come from *Flower Field*. The titles and descriptions here are for readers. The model saw numbered files with blank captions.
+Laying these out together, I noticed how often I give things a pedestal. The cylinder in *Lime Study* is barely wider than the fruit. In *Flower + Painting* the figure has enough room to walk around on it.
 
-## How far can twelve images go?
+The fourth result reminds me of two pieces at once. The seams between the colors look like *Colorful Wall*. The green strip running across them looks more like a piece of the landscape.
 
-Twelve images were enough for this experiment because I started with a model that could already make pictures. Black Forest Labs had trained [FLUX.2 Klein Base 4B](https://huggingface.co/black-forest-labs/FLUX.2-klein-base-4B) before I downloaded it. My part was to change what it tended to make when I asked for nothing in particular.
+## Process
 
-I kept the base model fixed and trained a small add-on called a **LoRA**. During training, the software mixed noise into an encoded version of each picture. The model practiced predicting how to get back toward the picture, and each attempt updated the LoRA. With twenty passes through twelve images, that came to **240 updates**. The adjustments fit in a 46 MiB file I can switch on or off.
+I ran this experiment on my Mac using [FLUX.2 Klein Base 4B](https://huggingface.co/black-forest-labs/FLUX.2-klein-base-4B), a generative image model from Black Forest Labs. It could already make pictures when I downloaded it. That’s the part that makes working with a small portfolio possible.
 
-### What ran on my Mac
+I trained a **LoRA**, a small file of adjustments that I can switch on and off while keeping the original model intact. The software mixed noise into an encoded copy of each image and practiced predicting how to get back to the picture. Each attempt updated the LoRA. With twelve pictures and twenty passes through the set, that came to 240 updates in about 23 minutes.
 
-This is a local use of generative AI. Once I had the model and software, I could disconnect from the internet. My Mac did the training and rendered the four pictures. I didn’t send the images to a cloud service to do either job.
+For training, I used numbered files and left the captions empty. The titles and descriptions on this page are for people looking at the work. When I ran the model with the LoRA, I started each picture from noise and left the text field empty again.
 
-The twelve images above were the **entire training set for my LoRA**. I didn’t collect any images from the web for it. The base model has its own, much larger training history. Black Forest Labs [describes some of that process](https://huggingface.co/black-forest-labs/FLUX.2-klein-base-4B#responsible-ai-development) without listing every image that went into it.
+The fine-tuning and rendering ran locally, so there was no need to upload the work to a cloud image service. All the pictures I used for the fine-tune came from my portfolio. The base model had its own earlier training, which Black Forest Labs [describes in part](https://huggingface.co/black-forest-labs/FLUX.2-klein-base-4B#responsible-ai-development). I don’t have a full list of those sources.
 
-## A second look
+## Trying a different edit
 
-Look at the pink *Flower Field* study, then at **seed 2**. The petal shape is familiar. So is the idea of giving it a surface to sit on. The surface has turned blue and seems to be folding up around it.
+The two *Flower Field* pictures accounted for a sixth of the training set. To see how much that choice mattered, you could swap them for two studies of metal, train a fresh LoRA and run the same four seeds. I’d look at the second picture first, especially where the petals meet the blue surface.
 
-In **seed 4**, the rectangular seams of *Colorful Wall* sit behind something that looks like the terrain in *Fake Landscape*. Those are visual connections I can point to. Tracing a particular fold to a single source image would be a guess.
-
-Here’s a way to direct a second round. Swap the two *Flower Field* images for two studies of metal, train again and keep the same four seeds. Would the petals disappear? Would the folds stay?
-
----
-
-[Run the experiment on a Mac](experiment/README.md) · [Inspect the 16 files and checksums](images/index.json) · [View the portfolio](https://work.atiliobarreda.com/)
+[Mac instructions and settings](experiment/README.md) · [Image files and checksums](images/index.json) · [Portfolio](https://work.atiliobarreda.com/)
