@@ -44,11 +44,11 @@ def verify():
             raise ValueError(f'Invalid seed or duration for image {seed}')
         if (record['prompt'] != '' or record['guidance'] != 1 or record['lora_strength'] != 1
                 or not re.fullmatch('[a-f0-9]{64}', record['lora_sha256'])):
-            raise ValueError('Check the prompt, guidance and adapter')
+            raise ValueError('Check the sampling settings and adapter')
         if shared is not None and shared != record:
             raise ValueError('The four samples have different settings')
         shared = record
-    print('Verified 12 originals, 4 samples, empty prompts and one shared adapter checksum.')
+    print('Verified the portfolio images, samples and shared adapter checksum.')
 
 
 if __name__ == '__main__':

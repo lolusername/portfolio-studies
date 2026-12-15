@@ -2,7 +2,7 @@
 
 [Atilio Barreda II](https://work.atiliobarreda.com/)
 
-I wanted to see what I repeat in my work without noticing. I fine-tuned an image model on my Mac using twelve of my illustrations and animation stills. I left the captions and prompts blank and changed only the random seed.
+I fine-tuned FLUX on my portfolio to see what I repeat in my work without noticing.
 
 <p align="center">
   <a href="images/seeds/01.png"><img src="images/seeds/01.png" width="48.41%" alt="Seed 1. Pale citron highlights pool over translucent blue and lavender forms."></a>
@@ -15,7 +15,7 @@ I wanted to see what I repeat in my work without noticing. I fine-tuned an image
 
 ## Work from the portfolio
 
-These are the twelve images I used, including four stills from animations and two studies from *Flower Field*.
+The selection includes illustrations and stills from my animations.
 
 <p align="center">
   <a href="images/portfolio/10.webp"><img src="images/portfolio/10.webp" width="33.29%" alt="Lime Study. A bright green lime balances on a metallic cylinder in a pink and sage haze."></a>
@@ -53,9 +53,7 @@ These are the twelve images I used, including four stills from animations and tw
 
 I used [FLUX.2 Klein Base 4B](https://huggingface.co/black-forest-labs/FLUX.2-klein-base-4B), an image model from Black Forest Labs. It could already make pictures when I downloaded it. That’s what made it possible to work with a small set of my own.
 
-I trained a **LoRA**, a set of adjustments I can switch on and off. The software added noise to an encoded copy of each image and practiced predicting how to get back to the picture. Each attempt updated the LoRA. Twenty passes through the twelve images took about 23 minutes.
-
-I made each study from a different pattern of random noise. The seed is the number that sets that pattern. The model saw numbered files with empty captions. The titles and descriptions here are for readers.
+I trained a **LoRA**, a set of adjustments I can switch on and off. The software added noise to an encoded copy of each image and practiced predicting how to get back to the picture. Each attempt updated the LoRA. The training took about 23 minutes on my Mac.
 
 My Mac handled both training and rendering locally. My portfolio was the entire source for this fine-tune. The base model has its own earlier training history, which Black Forest Labs [describes in part](https://huggingface.co/black-forest-labs/FLUX.2-klein-base-4B#responsible-ai-development).
 

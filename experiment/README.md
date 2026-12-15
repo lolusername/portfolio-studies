@@ -16,7 +16,7 @@ uv pip install -r requirements.txt
 python run.py
 ```
 
-The last command checks the included twelve portfolio images and prepares numbered copies with empty captions. To use your own set, add `--images "/path/to/your/folder"` to **both** invocations of `run.py` from the start. Use twelve distinct stills in JPEG, PNG or WebP format. Each set needs its own fresh checkout.
+The last command checks the included artwork and prepares numbered copies for training. To use your own set, add `--images "/path/to/your/folder"` to **both** invocations of `run.py` from the start. Use twelve distinct stills in JPEG, PNG or WebP format. Each set needs its own fresh checkout.
 
 ```sh
 python fetch.py
@@ -39,7 +39,6 @@ The app looks for the model in `experiment/`. To use an existing installation of
 | Training | 12 images, 20 passes, one image per update |
 | Adapter | Rank 8 across 100 projections |
 | Output | 768 × 768 px, 32 steps, LoRA strength 1, guidance 1 |
-| Text | Blank during training and generation |
 
 Run `python3 verify.py` from the repository root to check the published images and settings. Run `uv run python -m unittest discover -s tests` to test the app with a stand-in sampler.
 

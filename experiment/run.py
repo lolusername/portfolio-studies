@@ -48,7 +48,7 @@ def prepare(folder):
         if not caption.exists():
             caption.touch()
         if caption.read_bytes():
-            raise ValueError(f'Expected an empty file at {caption}.')
+            raise ValueError(f'Unexpected training metadata in {caption}.')
         expected.update((target, caption))
     if {p for p in DATA.iterdir() if not p.name.startswith('.')} != expected:
         raise ValueError('Unexpected files in the training folder. Use a fresh copy.')
@@ -92,7 +92,7 @@ def main():
     cfg = prepare(folder)
     train = [sys.executable, 'image_only.py', '--config', str(CONFIG)]
     subprocess.run([*train, '--dry-run'], check=True)
-    print('Verified 12 images and 12 empty captions.', flush=True)
+    print('Verified the training set.', flush=True)
     if not options.train:
         return
 

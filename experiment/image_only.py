@@ -1,4 +1,4 @@
-"""Prepare an isolated, caption-free fine-tune and run MFLUX with blank text."""
+"""Prepare the portfolio dataset and configure MFLUX."""
 from pathlib import Path
 
 CONFIG = Path('runs/image-only.json')
@@ -8,15 +8,14 @@ OUTPUT = Path('renders/image-only')
 
 
 def allow_blank_only():
-    # With MFLUX 0.24 the default empty-string shortcut gives Qwen zero tokens.
-    # Keep its normal wrapper and padding for empty content, identically at train and sample time.
+    # Use the same Qwen wrapper and padding in training and sampling.
     from mflux.models.common.tokenizer import LanguageTokenizer
     tokenize = LanguageTokenizer.tokenize
 
     def blank(self, prompt, *args, **kwargs):
         values = [prompt] if isinstance(prompt, str) else prompt
         if not values or any(p != '' for p in values):
-            raise ValueError('Image-only mode requires empty text.')
+            raise ValueError('Unexpected text input for this adapter.')
         kwargs['keep_empty'] = True
         return tokenize(self, prompt, *args, **kwargs)
 

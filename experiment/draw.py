@@ -1,4 +1,4 @@
-"""Sample the image-only LoRA from noise, varying only the random seed."""
+"""Generate studies with the local portfolio LoRA."""
 import argparse
 import hashlib
 import json
