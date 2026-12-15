@@ -2,9 +2,7 @@
 
 [Atilio Barreda II](https://work.atiliobarreda.com/)
 
-In one of my *Flower Field* studies, I put a pink flower on a square of shiny green material. There’s a similar arrangement in the upper right below. The surface is blue and curls up around the flower. Along the bottom edge it gets hard to tell the folds from the petals.
-
-These are the first four pictures I got after fine-tuning an image model on a selection of my work. I left the prompt blank. If I’d typed “flower,” seeing one come back wouldn’t have told me much.
+I wanted to see what I repeat in my work without noticing. I fine-tuned an image model on my Mac using twelve of my illustrations and animation stills. I left the captions and prompts blank and changed only the random seed.
 
 <p align="center">
   <a href="images/seeds/01.png"><img src="images/seeds/01.png" width="48.41%" alt="Seed 1. Pale citron highlights pool over translucent blue and lavender forms."></a>
@@ -13,13 +11,11 @@ These are the first four pictures I got after fine-tuning an image model on a se
   <a href="images/seeds/04.png"><img src="images/seeds/04.png" width="48.41%" alt="Seed 4. A glossy green ridge divides a grid of saturated colors, with a small curled form at its center."></a>
 </p>
 
-*768 × 768 px each. In reading order, the seeds are [1](images/seeds/01.json), [2](images/seeds/02.json), [3](images/seeds/03.json) and [4](images/seeds/04.json).*
-
-A seed determines the pattern of random noise the model starts with. I changed just that number each time and kept all four images as they came out.
+[Image settings](images/seeds/) · [Run the app](#local-app) · [Mac setup](experiment/README.md)
 
 ## Work from the portfolio
 
-I used the twelve images below. Four are stills from animations. Two are from *Flower Field*, including the pink one at the end of the first row.
+These are the twelve images I used, including four stills from animations and two studies from *Flower Field*.
 
 <p align="center">
   <a href="images/portfolio/10.webp"><img src="images/portfolio/10.webp" width="33.29%" alt="Lime Study. A bright green lime balances on a metallic cylinder in a pink and sage haze."></a>
@@ -53,22 +49,28 @@ I used the twelve images below. Four are stills from animations. Two are from *F
 
 *Dumb Algorithm · Flower + Painting · Texture Study (motion still)*
 
-Laying these out together, I noticed how often I give things a pedestal. The cylinder in *Lime Study* is barely wider than the fruit. In *Flower + Painting* the figure has enough room to walk around on it.
-
-The fourth result reminds me of two pieces at once. The seams between the colors look like *Colorful Wall*. The green strip running across them looks more like a piece of the landscape.
-
 ## Process
 
-I ran this experiment on my Mac using [FLUX.2 Klein Base 4B](https://huggingface.co/black-forest-labs/FLUX.2-klein-base-4B), a generative image model from Black Forest Labs. It could already make pictures when I downloaded it. That’s the part that makes working with a small portfolio possible.
+I used [FLUX.2 Klein Base 4B](https://huggingface.co/black-forest-labs/FLUX.2-klein-base-4B), an image model from Black Forest Labs. It could already make pictures when I downloaded it. That’s what made it possible to work with a small set of my own.
 
-I trained a **LoRA**, a small file of adjustments that I can switch on and off while keeping the original model intact. The software mixed noise into an encoded copy of each image and practiced predicting how to get back to the picture. Each attempt updated the LoRA. With twelve pictures and twenty passes through the set, that came to 240 updates in about 23 minutes.
+I trained a **LoRA**, a set of adjustments I can switch on and off. The software added noise to an encoded copy of each image and practiced predicting how to get back to the picture. Each attempt updated the LoRA. Twenty passes through the twelve images took about 23 minutes.
 
-For training, I used numbered files and left the captions empty. The titles and descriptions on this page are for people looking at the work. When I ran the model with the LoRA, I started each picture from noise and left the text field empty again.
+I made each study from a different pattern of random noise. The seed is the number that sets that pattern. The model saw numbered files with empty captions. The titles and descriptions here are for readers.
 
-The fine-tuning and rendering ran locally, so there was no need to upload the work to a cloud image service. All the pictures I used for the fine-tune came from my portfolio. The base model had its own earlier training, which Black Forest Labs [describes in part](https://huggingface.co/black-forest-labs/FLUX.2-klein-base-4B#responsible-ai-development). I don’t have a full list of those sources.
+My Mac handled both training and rendering locally. My portfolio was the entire source for this fine-tune. The base model has its own earlier training history, which Black Forest Labs [describes in part](https://huggingface.co/black-forest-labs/FLUX.2-klein-base-4B#responsible-ai-development).
 
-## Trying a different edit
+## Local app
 
-The two *Flower Field* pictures accounted for a sixth of the training set. To see how much that choice mattered, you could swap them for two studies of metal, train a fresh LoRA and run the same four seeds. I’d look at the second picture first, especially where the petals meet the blue surface.
+With [uv](https://docs.astral.sh/uv/) installed, run these commands in Terminal.
 
-[Mac instructions and settings](experiment/README.md) · [Image files and checksums](images/index.json) · [Portfolio](https://work.atiliobarreda.com/)
+```sh
+git clone https://github.com/lolusername/portfolio-studies.git
+cd portfolio-studies
+uv run app.py
+```
+
+Open [127.0.0.1:8000](http://127.0.0.1:8000/). Select a study to see it full size, then use the arrow keys or swipe. The **Source images** tab shows the original work.
+
+The FastAPI gallery runs without model weights. **Generate four** becomes available once you [set up a local adapter](experiment/README.md) on an Apple silicon Mac. New batches appear in the gallery as they render. The PNGs and their settings stay in `.local/renders/`, outside Git.
+
+[Image index](images/index.json) · [Portfolio](https://work.atiliobarreda.com/)
