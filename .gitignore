@@ -10,3 +10,6 @@ experiment/renders/
 experiment/runs/
 experiment/logs/
 my-art/
+.local/
+.pytest_cache/
+.ruff_cache/
