@@ -1,0 +1,13 @@
+{
+  "seed": 3,
+  "prompt": "",
+  "width": 768,
+  "height": 768,
+  "guidance": 1.0,
+  "num_inference_steps": 32,
+  "scheduler": "flow_match_euler_discrete",
+  "model": "black-forest-labs/FLUX.2-klein-base-4B",
+  "lora_sha256": "6248bd4eef3395f7a0dc5107cd5a4123fb807c7ec59ae9971c20941d60fcfd37",
+  "lora_strength": 1.0,
+  "duration": 103.4
+}

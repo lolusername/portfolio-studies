@@ -1,0 +1,142 @@
+{
+  "images/portfolio/01.webp": {
+    "work": "Colorful Wall",
+    "motion_still": false,
+    "sha256": "d6879546e6014dbe8b58be74626b9af02ea4c14871c5265febe64e88f942a627",
+    "size": [
+      1600,
+      2133
+    ]
+  },
+  "images/portfolio/02.webp": {
+    "work": "Cube Animation",
+    "motion_still": true,
+    "sha256": "b07ebeec6eb1834059a11e158e38721515ddd19f426df453fdaabb58d2bfc862",
+    "size": [
+      1440,
+      1920
+    ]
+  },
+  "images/portfolio/03.webp": {
+    "work": "Dreamlike Herbivore",
+    "motion_still": false,
+    "sha256": "7d3140d75f3a16c6397a0dbedb9891eb712b0785358f332f4770d14060d51b14",
+    "size": [
+      1600,
+      1600
+    ]
+  },
+  "images/portfolio/04.webp": {
+    "work": "Dumb Algorithm",
+    "motion_still": false,
+    "sha256": "67767b7e7ece402c836aa6d29bc24bbc796aef678d37a1959e5896e1a0b27832",
+    "size": [
+      1600,
+      1237
+    ]
+  },
+  "images/portfolio/05.webp": {
+    "work": "Fake Landscape",
+    "motion_still": true,
+    "sha256": "28d4bbbe9cf5e0a168766a4ec9ae0c0e0e78de58f6fcccaaabe5106bf05976c4",
+    "size": [
+      1800,
+      1200
+    ]
+  },
+  "images/portfolio/06.webp": {
+    "work": "Flower Field",
+    "motion_still": false,
+    "sha256": "5802444103d4221854e23501e8ca2dea97f9d0ba7900c29cc6e6cc06eb16cb4a",
+    "size": [
+      2400,
+      3200
+    ]
+  },
+  "images/portfolio/07.webp": {
+    "work": "Flower Field",
+    "motion_still": false,
+    "sha256": "343b88abb56b3bce7a803d112418c72c6b663d22a77b2769c15f6c0020f822d6",
+    "size": [
+      2400,
+      2400
+    ]
+  },
+  "images/portfolio/08.webp": {
+    "work": "Flower + Painting",
+    "motion_still": false,
+    "sha256": "fa02519104a64ae648ff90d7567eddf589defa1eb07d18d5c6ba0a2e16160f0c",
+    "size": [
+      2400,
+      1350
+    ]
+  },
+  "images/portfolio/09.webp": {
+    "work": "Green Bloom",
+    "motion_still": true,
+    "sha256": "fc65cff00de2e6da65f9dac7f80c349a4b823215cfe83261e97575df516db0e0",
+    "size": [
+      1080,
+      1920
+    ]
+  },
+  "images/portfolio/10.webp": {
+    "work": "Lime Study",
+    "motion_still": false,
+    "sha256": "cfbb07018e3d5beef94d2eb29534dfda34809e1e57001724666e5723d59cbb93",
+    "size": [
+      2400,
+      1800
+    ]
+  },
+  "images/portfolio/11.webp": {
+    "work": "Metal 7",
+    "motion_still": false,
+    "sha256": "67c0e57f303e94b255208ff4d93e4e31d8f790ebef8b6f388d4691c5fa29dd47",
+    "size": [
+      1600,
+      2199
+    ]
+  },
+  "images/portfolio/12.webp": {
+    "work": "Texture Study",
+    "motion_still": true,
+    "sha256": "d349ca8aac784bb57896b163ef36d4a2e724b43e83d069872fd0ac5be95264b1",
+    "size": [
+      1440,
+      936
+    ]
+  },
+  "images/seeds/01.png": {
+    "seed": 1,
+    "sha256": "f0609d7d64b47fa7405afc96de92f8748144ebead1a60359d581f7647ffd6edb",
+    "size": [
+      768,
+      768
+    ]
+  },
+  "images/seeds/02.png": {
+    "seed": 2,
+    "sha256": "5c06c822479e691cfba4534a9d21193aef848755add098a4c60ce75b2fabcd06",
+    "size": [
+      768,
+      768
+    ]
+  },
+  "images/seeds/03.png": {
+    "seed": 3,
+    "sha256": "606785534cd8ca118ed69538eae06232888849e927105a5e4ddd53ee05e7545a",
+    "size": [
+      768,
+      768
+    ]
+  },
+  "images/seeds/04.png": {
+    "seed": 4,
+    "sha256": "75d0e6ceba87fcbb50b62fd545a49d12cb5bcc3dfe66a18bcdc563faa2772cfd",
+    "size": [
+      768,
+      768
+    ]
+  }
+}
