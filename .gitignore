@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+.venv/
+.quality/
+*.safetensors
+*.zip
+experiment/dataset/
+experiment/weights/
+experiment/renders/
+experiment/runs/
+experiment/logs/
+my-art/
