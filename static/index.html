@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Portfolio Studies · Atilio Barreda II</title>
+  <link rel="icon" href="/images/seeds/02.png">
+  <link rel="stylesheet" href="/static/studio.css">
+  <script defer src="/static/studio.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>Portfolio Studies</h1>
+        <a class="artist" href="https://work.atiliobarreda.com/">Atilio Barreda II <span aria-hidden="true">↗</span></a>
+      </div>
+      <p id="statement">I wanted to see what I repeat in my work without noticing. I fine-tuned an image model on my Mac using twelve of my illustrations and animation stills. I left the captions and prompts blank and changed only the random seed.</p>
+    </header>
+    <div class="toolbar">
+      <nav aria-label="Gallery">
+        <button id="studies" aria-pressed="true"><span>Studies</span><sup></sup></button>
+        <button id="originals" aria-pressed="false"><span>Source images</span><sup></sup></button>
+      </nav>
+      <button id="generate" disabled>
+        <svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true">
+          <rect x="1" y="1" width="6" height="6"/><rect x="9" y="1" width="6" height="6"/>
+          <rect x="1" y="9" width="6" height="6"/><rect x="9" y="9" width="6" height="6"/>
+        </svg><span>Generate four</span>
+      </button>
+    </div>
+    <div id="notice" role="status" hidden></div>
+    <section id="gallery" aria-label="Studies"></section>
+    <footer>
+      <a href="https://github.com/lolusername/portfolio-studies#process">Process ↗</a>
+      <a href="https://github.com/lolusername/portfolio-studies/tree/main/experiment">Mac setup ↗</a>
+    </footer>
+    <noscript>Enable JavaScript to browse the gallery.</noscript>
+  </main>
+  <dialog aria-label="Image viewer">
+    <div class="viewer">
+      <div class="controls">
+        <span id="label" aria-live="polite"></span>
+        <a id="download" download>Download ↓</a>
+        <button id="close" aria-label="Close viewer">×</button>
+      </div>
+      <button id="previous" aria-label="Previous image">←</button>
+      <img id="detail" alt="">
+      <button id="next" aria-label="Next image">→</button>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -6,7 +6,8 @@
     "size": [
       1600,
       2133
-    ]
+    ],
+    "alt": "Colorful Wall. Pink, blue and acid green rectangles meet along glossy seams."
   },
   "images/portfolio/02.webp": {
     "work": "Cube Animation",
@@ -15,7 +16,8 @@
     "size": [
       1440,
       1920
-    ]
+    ],
+    "alt": "Cube Animation. A pale angular shard floats against a deeper blue field."
   },
   "images/portfolio/03.webp": {
     "work": "Dreamlike Herbivore",
@@ -24,7 +26,8 @@
     "size": [
       1600,
       1600
-    ]
+    ],
+    "alt": "Dreamlike Herbivore. A pink creature with long green fangs hovers above pointed leaves."
   },
   "images/portfolio/04.webp": {
     "work": "Dumb Algorithm",
@@ -33,7 +36,8 @@
     "size": [
       1600,
       1237
-    ]
+    ],
+    "alt": "Dumb Algorithm. Four copper rectangles interrupt a field of soft green flowers."
   },
   "images/portfolio/05.webp": {
     "work": "Fake Landscape",
@@ -42,7 +46,8 @@
     "size": [
       1800,
       1200
-    ]
+    ],
+    "alt": "Fake Landscape. An orange disc hangs above reflective green hills split by a blue waterfall."
   },
   "images/portfolio/06.webp": {
     "work": "Flower Field",
@@ -51,7 +56,8 @@
     "size": [
       2400,
       3200
-    ]
+    ],
+    "alt": "Flower Field. A turquoise ribbon cuts through three copper and magenta blooms."
   },
   "images/portfolio/07.webp": {
     "work": "Flower Field",
@@ -60,7 +66,8 @@
     "size": [
       2400,
       2400
-    ]
+    ],
+    "alt": "Flower Field. A folded pink flower rests on a green square above a peach pedestal."
   },
   "images/portfolio/08.webp": {
     "work": "Flower + Painting",
@@ -69,7 +76,8 @@
     "size": [
       2400,
       1350
-    ]
+    ],
+    "alt": "Flower + Painting. A tiny ochre figure stands on a transparent cylinder amid enormous flowers."
   },
   "images/portfolio/09.webp": {
     "work": "Green Bloom",
@@ -78,7 +86,8 @@
     "size": [
       1080,
       1920
-    ]
+    ],
+    "alt": "Green Bloom. Pale green flower clusters hover over dark green ripples."
   },
   "images/portfolio/10.webp": {
     "work": "Lime Study",
@@ -87,7 +96,8 @@
     "size": [
       2400,
       1800
-    ]
+    ],
+    "alt": "Lime Study. A bright green lime balances on a metallic cylinder in a pink and sage haze."
   },
   "images/portfolio/11.webp": {
     "work": "Metal 7",
@@ -96,7 +106,8 @@
     "size": [
       1600,
       2199
-    ]
+    ],
+    "alt": "Metal 7. A sharply creased silver form floats between blue and green ridges."
   },
   "images/portfolio/12.webp": {
     "work": "Texture Study",
@@ -105,7 +116,8 @@
     "size": [
       1440,
       936
-    ]
+    ],
+    "alt": "Texture Study. A pleated silver and bronze form catches light against charcoal gray."
   },
   "images/seeds/01.png": {
     "seed": 1,
@@ -113,7 +125,8 @@
     "size": [
       768,
       768
-    ]
+    ],
+    "alt": "Seed 1. Pale citron highlights pool over translucent blue and lavender forms."
   },
   "images/seeds/02.png": {
     "seed": 2,
@@ -121,7 +134,8 @@
     "size": [
       768,
       768
-    ]
+    ],
+    "alt": "Seed 2. A cluster of copper-pink petals rests on a folded, reflective blue surface."
   },
   "images/seeds/03.png": {
     "seed": 3,
@@ -129,7 +143,8 @@
     "size": [
       768,
       768
-    ]
+    ],
+    "alt": "Seed 3. Flat, interlocking green and ochre shapes break into orange and violet along the edges."
   },
   "images/seeds/04.png": {
     "seed": 4,
@@ -137,6 +152,7 @@
     "size": [
       768,
       768
-    ]
+    ],
+    "alt": "Seed 4. A glossy green ridge divides a grid of saturated colors, with a small curled form at its center."
   }
 }
